@@ -1,0 +1,25 @@
+# Neural FCA on Palmer Penguins
+
+Course project for Ordered Sets in Data Analysis at HSE. The notebook builds a disjunctive concept lattice from the Palmer Penguins data and uses ten selected concepts as hidden neurons. The reference model scored **0.931 mean test macro-F1** over three stratified splits.
+
+## Run the notebook
+
+Use Python 3.12. From the repository root, run these commands in the same Python environment.
+
+```bash
+python -m pip install -r requirements.txt
+python -m jupyterlab notebooks/Neural_FCA_Penguins.ipynb
+```
+
+In JupyterLab, select **Run All Cells**. The notebook loads the data from the CRAN package `palmerpenguins`. 
+
+## Files
+
+- `notebooks/Neural_FCA_Penguinsipynb` runs the full experiment.
+- `reports/report.pdf` contains the report.
+- `reports/presentation.pdf` contains the slides.
+- `outputs/explanations/penguin_1_path.csv` traces a correct Adélie prediction.
+- `outputs/explanations/penguin_37_path.csv` traces an Adélie misclassified as Chinstrap.
+
+[Dataset](https://allisonhorst.github.io/palmerpenguins/) 
+[Assignment](https://github.com/MariiaZueva/neuralFCA)
