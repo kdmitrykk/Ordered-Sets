@@ -15,7 +15,7 @@ In JupyterLab, select **Run All Cells**. The notebook loads the data from the CR
 
 ## Files
 
-- `notebooks/Neural_FCA_Penguinsipynb` runs the full experiment.
+- `notebooks/Neural_FCA_Penguins.ipynb` runs the full experiment.
 - `reports/report.pdf` contains the report.
 - `reports/presentation.pdf` contains the slides.
 - `outputs/explanations/penguin_1_path.csv` traces a correct Adélie prediction.
