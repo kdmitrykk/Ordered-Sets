@@ -15,11 +15,13 @@ In JupyterLab, select **Run All Cells**. The notebook loads the data from the CR
 
 ## Files
 
-- `notebooks/Neural_FCA_Penguins.ipynb` runs the full experiment.
-- `reports/report.pdf` contains the report.
-- `reports/presentation.pdf` contains the slides.
-- `outputs/explanations/penguin_1_path.csv` traces a correct Adélie prediction.
-- `outputs/explanations/penguin_37_path.csv` traces an Adélie misclassified as Chinstrap.
+- [Notebook](notebooks/Neural_FCA_Penguins.ipynb) runs the full experiment.
+- [Raw data](data/penguins_raw.csv) contains the original Palmer Penguins table.
+- [Binary data](data/penguins_binary.csv) contains 13 binary features for all penguins. The cutoffs were fitted on the training portion of the first split.
+- [Selected concepts](outputs/concepts.csv) lists the concepts used in the reference network.
+- [Penguin 1](outputs/penguin_1_path.csv) traces a correct Adélie prediction.
+- [Penguin 37](outputs/penguin_37_path.csv) traces an Adélie misclassified as Chinstrap.
+- [Report](reports/report.pdf) and [presentation](reports/presentation.pdf) describe the experiments and results.
 
 [Dataset](https://allisonhorst.github.io/palmerpenguins/) 
 [Assignment](https://github.com/MariiaZueva/neuralFCA)
