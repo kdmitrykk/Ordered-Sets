@@ -1,0 +1,6 @@
+Concept,Intent,Active inputs and weights,Predecessor contributions,Concept bias,Pre-activation,Activation,Output weight,Logit contribution
+C7,Bill length ≤ 40.80 mm OR Bill depth > 18.50 mm,Bill length ≤ 40.80 mm (+2.52),C4 (+1.12),-1.8109315633773804,1.8318932056427002,0.8619871,2.2709942,1.9575677
+C4,Bill length ≤ 40.80 mm,Bill length ≤ 40.80 mm (+2.88),∅,-1.441544771194458,1.437936782836914,0.808135,2.4033737,1.9422504
+C1,Bill length ≤ 40.80 mm OR Flipper length ≤ 193.00 mm,Bill length ≤ 40.80 mm (+2.81); Flipper length ≤ 193.00 mm (+0.50),C4 (+0.83),-1.8162978887557983,2.327325701713562,0.91111493,2.0601873,1.8770674
+C10,Bill length ≤ 40.80 mm OR Bill depth > 18.50 mm OR Flipper length ≤ 193.00 mm,Bill length ≤ 40.80 mm (+1.43); Flipper length ≤ 193.00 mm (+3.67),C1 (+0.04); C7 (+0.69),-1.6973291635513306,4.1350497007369995,0.9842502,1.2210374,1.2018063
+C2,Bill length > 47.30 mm,∅,∅,-2.0603513717651367,-2.0603513717651367,0.1130106,-2.9231215,-0.33034372

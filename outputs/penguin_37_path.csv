@@ -1,0 +1,6 @@
+Concept,Intent,Active inputs and weights,Predecessor contributions,Concept bias,Pre-activation,Activation,Output weight,Logit contribution
+C10,Bill length ≤ 40.80 mm OR Bill depth > 18.50 mm OR Flipper length ≤ 193.00 mm,Flipper length ≤ 193.00 mm (+3.67),C1 (+0.01); C7 (+0.14),-1.6973291635513306,2.121775448322296,0.89300174,2.133504,1.9052227
+C2,Bill length > 47.30 mm,∅,∅,-2.0603513717651367,-2.0603513717651367,0.1130106,3.5456283,0.4006936
+C5,"Flipper length (193.00, 209.00] mm",∅,∅,-0.10503415763378143,-0.10503415763378143,0.47376558,0.83017397,0.39330786
+C6,Bill depth ≤ 16.10 mm OR Body mass > 4550.00 g,∅,C9 (+0.20),-1.8855838775634766,-1.6816356033086777,0.15687901,-2.3444753,-0.36779895
+C4,Bill length ≤ 40.80 mm,∅,∅,-1.441544771194458,-1.441544771194458,0.19130623,-1.5012218,-0.2871931
